@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Zee Clock</string>
+    <string name="title_activity_main">Zee Clock</string>
+    <string name="package_name">com.zeeclock.app</string>
+    <string name="custom_url_scheme">com.zeeclock.app</string>
+</resources>
